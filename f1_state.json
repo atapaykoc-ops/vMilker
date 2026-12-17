@@ -54,7 +54,7 @@
  "ekstra:NES": 1789056000000,
  "ekstra:FIL": 1789372800000,
  "yas:FIL": true,
- "ekstra:AEON": 1789732800000,
+ "ekstra:AEON": 1797523200000,
  "genis:GRT": 1790596800000,
  "yas:GRT": true,
  "ekstra:GRT": 1790596800000,
@@ -73,5 +73,7 @@
  "ekstra:MEW": 1792569600000,
  "ekstra:BIGTIME": 1792843200000,
  "yas:BIGTIME": true,
- "ekstra:HUMA": 1794902400000
+ "ekstra:HUMA": 1794902400000,
+ "donuk:AEON": 1797523200000,
+ "genis:AEON": 1797523200000
 }

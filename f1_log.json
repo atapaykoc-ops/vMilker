@@ -694,5 +694,38 @@
   "cikis": 0.007205,
   "pnl": 0.14331,
   "golge": "DOLMADI"
+ },
+ {
+  "kural": "donuk",
+  "coin": "AEON",
+  "derin": false,
+  "giris_ts": 1797523200000,
+  "giris": 0.01547,
+  "v1": 0.748,
+  "cikis_ts": 1797609600000,
+  "cikis": null,
+  "pnl": null
+ },
+ {
+  "kural": "genis",
+  "coin": "AEON",
+  "derin": false,
+  "giris_ts": 1797523200000,
+  "giris": 0.01547,
+  "v1": 0.748,
+  "cikis_ts": 1797609600000,
+  "cikis": null,
+  "pnl": null
+ },
+ {
+  "kural": "ekstra",
+  "coin": "AEON",
+  "derin": false,
+  "giris_ts": 1797523200000,
+  "giris": 0.01547,
+  "v1": 0.748,
+  "cikis_ts": 1797609600000,
+  "cikis": null,
+  "pnl": null
  }
 ]
