@@ -703,8 +703,8 @@
   "giris": 0.01547,
   "v1": 0.748,
   "cikis_ts": 1797609600000,
-  "cikis": null,
-  "pnl": null
+  "cikis": 0.01577,
+  "pnl": -0.02089
  },
  {
   "kural": "genis",
@@ -714,8 +714,8 @@
   "giris": 0.01547,
   "v1": 0.748,
   "cikis_ts": 1797609600000,
-  "cikis": null,
-  "pnl": null
+  "cikis": 0.01577,
+  "pnl": -0.02089
  },
  {
   "kural": "ekstra",
@@ -725,7 +725,7 @@
   "giris": 0.01547,
   "v1": 0.748,
   "cikis_ts": 1797609600000,
-  "cikis": null,
-  "pnl": null
+  "cikis": 0.01577,
+  "pnl": -0.02089
  }
 ]
